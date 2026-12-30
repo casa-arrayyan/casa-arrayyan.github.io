@@ -5,7 +5,7 @@ from scipy.signal import resample_poly
 sys.argv=sys.argv[:1]
 from lex import ph
 from pi import syn,SR
-AKAR='/home/claude/redhood-17.github.io/'
+AKAR='/home/claude/casa-arrayyan.github.io/'
 K={'mulai':'Waktunya istirahat dulu, ya!','dulu':'Istirahat dulu, ya!','ayo':'Ayo, main lagi!','habis':'Hari ini mainnya sudah cukup. Besok kita main lagi, ya!','besok':'Besok kita main lagi, ya!'}
 def trim(x):
     e=np.sqrt(np.convolve(x**2,np.ones(220)/220,'same'));i=np.where(e>e.max()*.018)[0];x=x[max(0,i[0]-330):i[-1]+900].copy()

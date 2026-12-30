@@ -121,7 +121,7 @@ function ulang(e,k){e.classList.remove(k);void e.offsetWidth;e.classList.add(k)}
 function tampil(jenis){
   if(layar===jenis)return;const baru=!layar;layar=jenis;keluar=false;
   if(baru){tuan=document.createElement('div');tuan.id='waktu-istirahat';tuan.style.cssText='all:initial;position:fixed;inset:0;z-index:2147483647';tuan.attachShadow({mode:'open'})}
-  const rumah=document.getElementById('pulang')?.href||'https://redhood-17.github.io/#hafiz',habis=jenis==='habis';
+  const rumah=document.getElementById('pulang')?.href||'https://casa-arrayyan.github.io/#hafiz',habis=jenis==='habis';
   tuan.shadowRoot.innerHTML=`<style>${GAYA}</style><div id="w" class="${jenis}" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="j">
 ${[[3,12,8,0],[4,34,5,.7],[3,58,13,1.300],[5,22,22,.4],[3,90,6,1.800],[4,48,27,2.200],[3,7,33,1]].map(([l,x,y,t])=>`<i class="bin" style="--l:${l}px;left:${x}%;top:${y}%;--t:${t}s"></i>`).join('')}
 <div class="surya"></div>${[[130,-6,'20%',22],[104,74,'27%',30],[88,30,'5%',26]].map(([l,x,y,t])=>`<div class="awan" style="--l:${l}px;--x:${x}%;--y:${y};--t:${t}s">${AWAN}</div>`).join('')}

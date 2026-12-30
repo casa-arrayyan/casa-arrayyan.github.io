@@ -1,6 +1,6 @@
 # Redhood
 
-Beranda dan semua game: https://redhood-17.github.io
+Beranda dan semua game: https://casa-arrayyan.github.io
 
 Satu folder untuk satu game, masing-masing berdiri sendiri.
 

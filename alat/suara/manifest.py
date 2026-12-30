@@ -1,5 +1,5 @@
 import re
-G='/home/claude/redhood-17.github.io/game-abang-hafiz/'
+G='/home/claude/casa-arrayyan.github.io/game-abang-hafiz/'
 H='Abang Hafiz'
 KATA='satu dua tiga empat lima'.split();K10=KATA+'enam tujuh delapan sembilan sepuluh'.split()
 VEH=['pemadam kebakaran','bus','mobil polisi','kereta api','pesawat','kapal laut','ekskavator','helikopter']
